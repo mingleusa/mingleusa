@@ -1,2 +1,3 @@
 # job-specific resumes stay local
 tailored/
+__pycache__/

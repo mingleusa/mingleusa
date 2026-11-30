@@ -85,25 +85,25 @@ _2007 - 2008_
 
 _SvelteKit, TypeScript_
 
-- My portfolio and custom CMS, with tests, accessibility checks, and CI.
+- My portfolio and custom CMS, with tests, accessibility checks, and CI
 
 ### **[jordanmingle.com](https://jordanmingle.com)**
 
 _Web design business site_
 
-- Where clients request websites, web apps, APIs, and internal tools.
+- Where clients request websites, web apps, APIs, and internal tools
 
 ### **[Rizzo CSS](https://rizzo-css.vercel.app/)**
 
 _CSS, PostCSS, OKLCH theming · [GitHub](https://github.com/mingleusa/rizzo-css) · [npm](https://www.npmjs.com/package/rizzo-css)_
 
-- Open-source CSS design system with 58 accessibility-first components (WCAG AA), 14 OKLCH themes, and a CLI. Published on npm.
+- Open-source CSS design system with 58 accessibility-first components (WCAG AA), 14 OKLCH themes, and a CLI; published on npm
 
 ### **[Client Portfolio](https://jordanmingle.dev/works)**
 
 _WordPress, Rails, SvelteKit_
 
-- 13 client sites and apps built on WordPress, Ruby on Rails, and SvelteKit.
+- 13 client sites and apps built on WordPress, Ruby on Rails, and SvelteKit
 
 ---
 
