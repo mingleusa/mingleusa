@@ -8,7 +8,7 @@
 
 ## Summary
 
-Full-stack developer with nearly two decades of hands-on technical work, spanning hardware repair, team-based web development, solo freelancing, and founding Dev Thunder. Specializes in **Ruby on Rails** and **SvelteKit** with **TypeScript**, builds custom **WordPress** plugins and themes, and has delivered 13+ client and product projects end to end, from infrastructure to frontend, with a focus on performance, accessibility, and clean APIs.
+Full-stack developer with nearly two decades of hands-on technical work, spanning hardware repair, team-based web development, solo freelancing, and founding Dev Thunder. Specializes in **Ruby on Rails** and **SvelteKit** with **TypeScript**, builds custom **WordPress** plugins and themes, and has delivered 14+ client and product projects end to end, from infrastructure to frontend, with a focus on performance, accessibility, and clean APIs.
 
 ---
 
@@ -103,7 +103,7 @@ _CSS, PostCSS, OKLCH theming · [GitHub](https://github.com/mingleusa/rizzo-css)
 
 _WordPress, Rails, SvelteKit_
 
-- 13 client sites and apps built on WordPress, Ruby on Rails, and SvelteKit
+- 14 client sites and apps built on WordPress, Ruby on Rails, and SvelteKit
 
 ---
 

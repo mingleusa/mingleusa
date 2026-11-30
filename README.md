@@ -2,7 +2,7 @@
 
 Full-stack developer in Pennsylvania. I've been building on the web since 2017: solo freelance, team-based development, and now running my own company, **Dev Thunder**.
 
-I specialize in **Ruby on Rails** and **SvelteKit** with **TypeScript**, build custom **WordPress** plugins and themes, and style with **CSS / Tailwind / Sass**. Nearly two decades of hands-on technical work, from hardware repair to 13+ client and product projects delivered end to end, with a focus on performance, accessibility, and clean APIs.
+I specialize in **Ruby on Rails** and **SvelteKit** with **TypeScript**, build custom **WordPress** plugins and themes, and style with **CSS / Tailwind / Sass**. Nearly two decades of hands-on technical work, from hardware repair to 14+ client and product projects delivered end to end, with a focus on performance, accessibility, and clean APIs.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
