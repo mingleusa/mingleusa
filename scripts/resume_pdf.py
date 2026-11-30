@@ -25,12 +25,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "RESUME.md"
 OUTPUT = ROOT / "Jordan_Mingle_Resume.pdf"
 FONTS = ROOT.parent / "fonts" / "Lato"  # ../fonts/Lato in the assets folder; falls back to Noto Sans
-DATES = re.compile(r"^_((?:19|20)\d\d\s*-\s*(?:(?:19|20)\d\d|Present))_$")
+DATES = re.compile(r"^_((?:19|20)\d\d(?:\s*-\s*(?:(?:19|20)\d\d|Present))?)_$")  # "2018 - 2021", "2021 - Present" or "2008"
 
 CSS = """
-@page { size: Letter; margin: 0.45in 0.55in; }
+@page { size: Letter; margin: 0.4in 0.5in; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: Lato, "Noto Sans", sans-serif; font-size: 9.4pt; line-height: 1.26; color: #111; }
+body { margin: 0; font-family: Lato, "Noto Sans", sans-serif; font-size: 9.4pt; line-height: 1.2; color: #111; }
 a { color: inherit; text-decoration: none; }
 h1 { font-size: 22pt; font-weight: 900; margin: 0 0 2pt; }
 .contact { font-size: 8.8pt; margin: 0 0 6pt; }
@@ -166,7 +166,7 @@ def check(pdf: Path) -> None:
     first = next((line for line in raw.splitlines() if line.strip()), "")
     if DATES.match(f"_{first.strip()}_"):
         sys.exit(f"Reading-order check failed: the PDF text starts with dates ({first.strip()})")
-    for match in re.finditer(r"^### \*\*(.+?)\*\*.*\n+_((?:19|20)\d\d\s*-\s*\S+)_", SOURCE.read_text(), re.M):
+    for match in re.finditer(r"^### \*\*(.+?)\*\*.*\n+_((?:19|20)\d\d(?:\s*-\s*\S+)?)_", SOURCE.read_text(), re.M):
         role, dates = match.group(1), match.group(2)
         if not re.search(re.escape(role) + r"[^\n]*\s+" + re.escape(dates), raw):
             sys.exit(f"Reading-order check failed: '{dates}' does not follow '{role}' in the PDF text")

@@ -36,11 +36,14 @@ $ bench --readout
 
 ### 🛠️ How I got here
 
-1. **2008 - Freelance IT repair**: 150+ computer hardware and IT repairs, explaining each fault in plain terms.
-2. **2014 - Eastside Computer**: retail and bench work: triage, diagnostics, parts sourcing.
-3. **2017 - Jordan Mingle Web Designs**: went solo as an independent freelancer, owning each project from scoping to delivery.
-4. **2018 - My Domain Labs**: team-based web development: client sites, hosting, domains, SSL, deploys.
-5. **2021 - Dev Thunder**: founded my own company, now building toward combined hosting + development.
+1. **2007 - The Internet Place**: data entry at an internet service provider that also offered website hosting.
+2. **2008 - ICT Group**: inbound customer service calls at a call center, measured on quality scores.
+3. **2008 - Freelance IT repair**: 150+ computer hardware and IT repairs, explaining each fault in plain terms.
+4. **2010 - Top Drawer Menswear**: e-commerce sales: product photos, store listings, and shipping.
+5. **2014 - Eastside Computer**: retail and bench work: triage, diagnostics, parts sourcing.
+6. **2017 - Jordan Mingle Web Designs**: went solo as an independent freelancer, owning each project from scoping to delivery.
+7. **2018 - My Domain Labs**: team-based web development: client sites, hosting, domains, SSL, deploys.
+8. **2021 - Dev Thunder**: founded my own company, now building toward combined hosting + development.
 
 <img src="./divider.svg" width="100%" height="16" alt="" />
 

@@ -45,22 +45,37 @@ _2018 - 2021_
 
 _2017 - 2019_
 
-- Ran an independent design and development practice, owning each project from scoping through delivery and client communication
-- Designed, built, and maintained websites for independent clients under the Jordan Mingle Web Designs name
+- Designed, built, and maintained websites for independent clients, owning each project from scoping through delivery
 
 ### **Sales & Bench Technician** · Eastside Computer
 
 _2014 - 2016_
 
-- Sold and supported computer hardware, handling triage, diagnostics, and parts sourcing at the bench
-- Translated technical trade-offs into plain terms for customers
+- Sold and supported computer hardware (triage, diagnostics, parts sourcing), explaining trade-offs in plain terms
 
 ### **Freelance Computer & IT Repair Technician**
 
 _2008 - 2013_
 
-- Completed 150+ computer hardware and IT repairs for customers as an independent technician
-- Explained each fault and the repair options in plain terms
+- Completed 150+ computer hardware and IT repairs, explaining each fault and the repair options in plain terms
+
+### **E-commerce Sales Associate** · Top Drawer Menswear
+
+_2010 - 2011_
+
+- Photographed products, posted listings on the store's e-commerce site, and prepared orders for shipping
+
+### **Customer Service Representative** · ICT Group
+
+_2008_
+
+- Answered inbound customer service calls at a call center, measured on quality scores
+
+### **Data Entry Clerk** · The Internet Place
+
+_2007 - 2008_
+
+- Handled data entry for an internet service provider that also offered website hosting
 
 ---
 
