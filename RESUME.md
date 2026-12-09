@@ -28,10 +28,10 @@ Full-stack developer with nearly two decades of hands-on technical work, spannin
 
 _2021 - Present_
 
-- Own the full stack for client work with Ruby on Rails and SvelteKit: marketing and product sites, APIs, front-end state, and accessibility
+- Own the full stack for client work in Ruby on Rails, Go, SvelteKit, and WordPress: sites, apps, APIs, and accessibility
 - Ship releases with automated tests, CI, and logging on high-risk paths
 - Manage client-hosted servers from setup through maintenance; advise on hardware purchases and repair computers
-- Serve local clients across north-central Pennsylvania; expanding toward a combined web hosting and development offering
+- Run web hosting, domains, and email for local clients across north-central Pennsylvania, with monitoring and backups
 
 ### **Web Developer** · My Domain Labs
 
