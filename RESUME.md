@@ -8,17 +8,17 @@
 
 ## Summary
 
-Full-stack developer with nearly two decades of hands-on technical work, spanning hardware repair, team-based web development, solo freelancing, and founding Dev Thunder. Specializes in **Ruby on Rails** and **SvelteKit** with **TypeScript**, builds custom **WordPress** plugins and themes, and has delivered 14+ client and product projects end to end, from infrastructure to frontend, with a focus on performance, accessibility, and clean APIs.
+Full-stack developer with nearly two decades of hands-on technical work, spanning hardware repair, team-based web development, solo freelancing, and founding Dev Thunder. Specializes in **Ruby on Rails**, **Go**, and **SvelteKit** with **TypeScript**, builds custom **WordPress** plugins and themes, and has delivered 14+ client and product projects end to end, from infrastructure to frontend, with a focus on performance, accessibility, and clean APIs.
 
 ---
 
 ## Technical Skills
 
-| **Frontend**                                | **Backend**                                    | **Data & APIs**                  | **DevOps & Tooling**                                                  |
-| ------------------------------------------- | ---------------------------------------------- | -------------------------------- | --------------------------------------------------------------------- |
-| Svelte, SvelteKit, TypeScript               | Ruby, Ruby on Rails, Hotwire (Turbo, Stimulus) | PostgreSQL, SQLite, ActiveRecord | Docker, CI/CD (GitHub Actions)                                        |
-| WordPress (Elementor, WooCommerce, plugins) | PHP, REST APIs, authentication                 | Third-party API integrations     | Linux (SSH, systemd, shell scripting), Git, RSpec, Vitest, Playwright |
-| HTML, CSS, Tailwind CSS, Sass               | JavaScript                                     | -                                | Cloudflare, Plesk, hosting, DNS, SSL                                  |
+| **Frontend**                                | **Backend**                                        | **Data & APIs**                  | **DevOps & Tooling**                                                  |
+| ------------------------------------------- | -------------------------------------------------- | -------------------------------- | --------------------------------------------------------------------- |
+| Svelte, SvelteKit, TypeScript               | Ruby, Ruby on Rails, Go, Hotwire (Turbo, Stimulus) | PostgreSQL, SQLite, ActiveRecord | Docker, CI/CD (GitHub Actions)                                        |
+| WordPress (Elementor, WooCommerce, plugins) | PHP, REST APIs, authentication                     | Third-party API integrations     | Linux (SSH, systemd, shell scripting), Git, RSpec, Vitest, Playwright |
+| HTML, CSS, Tailwind CSS, Sass               | JavaScript                                         | -                                | Cloudflare, Plesk, hosting, DNS, SSL                                  |
 
 ---
 
@@ -101,9 +101,9 @@ _CSS, PostCSS, OKLCH theming · [GitHub](https://github.com/mingleusa/rizzo-css)
 
 ### **[Client Portfolio](https://jordanmingle.dev/works)**
 
-_WordPress, Rails, SvelteKit_
+_WordPress, Rails, Go, SvelteKit_
 
-- 14 client sites and apps built on WordPress, Ruby on Rails, and SvelteKit
+- 14 client sites and apps built on WordPress, Ruby on Rails, Go, and SvelteKit, including two live Rails apps I rewrote in Go
 
 ---
 

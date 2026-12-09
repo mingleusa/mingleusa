@@ -2,11 +2,12 @@
 
 Full-stack developer in Pennsylvania. I've been building on the web since 2017: solo freelance, team-based development, and now running my own company, **Dev Thunder**.
 
-I specialize in **Ruby on Rails** and **SvelteKit** with **TypeScript**, build custom **WordPress** plugins and themes, and style with **CSS / Tailwind / Sass**. Nearly two decades of hands-on technical work, from hardware repair to 14+ client and product projects delivered end to end, with a focus on performance, accessibility, and clean APIs.
+I specialize in **Ruby on Rails**, **Go**, and **SvelteKit** with **TypeScript**, build custom **WordPress** plugins and themes, and style with **CSS / Tailwind / Sass**. Nearly two decades of hands-on technical work, from hardware repair to 14+ client and product projects delivered end to end, with a focus on performance, accessibility, and clean APIs.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
   <img src="https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Rails" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
@@ -26,6 +27,7 @@ I specialize in **Ruby on Rails** and **SvelteKit** with **TypeScript**, build c
 $ bench --readout
 
 [OK]  Rails & APIs        ActiveRecord, background jobs, auth
+[OK]  Go                  net/http, pgx, one static binary
 [OK]  Svelte / SvelteKit  Type-safe fullstack apps, TypeScript
 [OK]  UI & styling        Accessible CSS, Tailwind, Sass
 [OK]  WordPress           Custom plugins, themes, long-term client sites
@@ -88,9 +90,9 @@ WordPress site for an auto detailing shop, maintained since 2017.
 
 **[Gunopoly](https://gunopoly.com/)**
 
-A classifieds marketplace and forum with location filtering.
+A classifieds marketplace and forum with location filtering, rewritten from Rails to Go in 2026.
 
-`Rails` `Hotwire` `Tailwind`
+`Go` `PostgreSQL` `Hotwire` `Tailwind`
 
 </td>
 </tr>
