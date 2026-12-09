@@ -45,7 +45,7 @@ $ bench --readout
 5. **2014 - Eastside Computer**: retail and bench work: triage, diagnostics, parts sourcing.
 6. **2017 - Jordan Mingle Web Designs**: went solo as an independent freelancer, owning each project from scoping to delivery.
 7. **2018 - My Domain Labs**: team-based web development: client sites, hosting, domains, SSL, deploys.
-8. **2021 - Dev Thunder**: founded my own company, now building toward combined hosting + development.
+8. **2021 - Dev Thunder**: founded my own company: custom sites and apps, WordPress, and web hosting.
 
 <img src="./divider.svg" width="100%" height="16" alt="" />
 
@@ -102,9 +102,9 @@ A classifieds marketplace and forum with location filtering, rewritten from Rail
 
 ### 🏢 Dev Thunder
 
-`[●] status: building - full-stack dev now, hosting coming online`
+`[●] status: live - full-stack dev, WordPress sites, and web hosting`
 
-My own company: full-stack development for local clients across north-central Pennsylvania, expanding toward a combined web hosting and development offering.
+My own company: full-stack development, WordPress sites, and web hosting (domains, email, monitoring, and backups) for local clients across north-central Pennsylvania. [devthunder.com](https://www.devthunder.com)
 
 <img src="./divider.svg" width="100%" height="16" alt="" />
 
